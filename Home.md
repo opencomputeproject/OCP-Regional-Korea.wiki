@@ -1,3 +1,5 @@
+![Korea Regional Community logo](https://146a55aca6f00848c565-a7635525d40ac1c70300198708936b4e.ssl.cf1.rackcdn.com/images/9a1223a12d7efd9271f40a1b13497a6b5cc6e56f.png)
+
 # Welcome to the OCP Korea workstream WIKI!
 
 *Disclaimer: Please do not submit any confidential information to the Project Community. All presentation materials, proposals, meeting minutes and/or supporting documents are published by OCP and are open to the public in accordance to OCP's Bylaws and IP Policy. This can be found on the [OCP Policies](https://www.opencompute.org/about/ocp-policies/) page. If you have any questions please contact OCP.*
