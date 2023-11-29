@@ -1,4 +1,4 @@
-![Korea Regional Community logo](https://146a55aca6f00848c565-a7635525d40ac1c70300198708936b4e.ssl.cf1.rackcdn.com/images/9a1223a12d7efd9271f40a1b13497a6b5cc6e56f.png =200x)
+<img src="https://146a55aca6f00848c565-a7635525d40ac1c70300198708936b4e.ssl.cf1.rackcdn.com/images/9a1223a12d7efd9271f40a1b13497a6b5cc6e56f.png" width="125" alt="Korea Regional Community logo" />
 
 # Welcome to the OCP Korea workstream WIKI!
 
